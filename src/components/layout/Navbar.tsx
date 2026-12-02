@@ -8,8 +8,8 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { name: "Home", href: "#hero" },
   { name: "Skills", href: "#doors" },
-  { name: "Projects", href: "#doors" },
   { name: "Journey", href: "#story" },
+  { name: "Projects", href: "#projects" },
   { name: "About", href: "#story" },
   { name: "Contact", href: "#contact" },
 ];

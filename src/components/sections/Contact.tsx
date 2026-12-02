@@ -95,7 +95,7 @@ export function Contact() {
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         <SectionHeading
-          badge="03 // CONNECT"
+          badge="04 // CONNECT"
           title="Get In Touch"
           subtitle="Have a question, feedback on my learning projects, or want to connect with a fellow student? Feel free to reach out."
         />

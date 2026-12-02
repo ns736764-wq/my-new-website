@@ -16,7 +16,8 @@ const navLinks = [
   { number: "01", name: "HOME & ABILITY", href: "#hero", desc: "Identity & 3D Holographic Card" },
   { number: "02", name: "SKILL DOORS", href: "#doors", desc: "Swipe along the wall • One door per skill" },
   { number: "03", name: "MY STORY", href: "#story", desc: "Education & Career Timeline" },
-  { number: "04", name: "CONTACT", href: "#contact", desc: "Collaborations & Direct Frequency" },
+  { number: "04", name: "PROJECTS", href: "#projects", desc: "SetuPath — Student Opportunity Portal" },
+  { number: "05", name: "CONTACT", href: "#contact", desc: "Collaborations & Direct Frequency" },
 ];
 
 export function MenuDrawer({ isOpen, onClose }: MenuDrawerProps) {

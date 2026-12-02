@@ -172,6 +172,11 @@ html.light #story {
   background-color: #f5f0e8 !important;
 }
 
+html.light #projects {
+  background-color: #f0e9dd !important;
+  border-color: rgba(80, 65, 50, 0.1) !important;
+}
+
 html.light #contact {
   background-color: #eee7dc !important;
 }
