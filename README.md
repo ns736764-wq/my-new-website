@@ -1,4 +1,4 @@
-# 🌌 Cinematic 3D Developer Portfolio — Rishi Thakor Edition
+# 🌌 Cinematic 3D Developer Portfolio — Nikhil Singh
 
 A premium, dark obsidian-themed personal developer portfolio inspired by the visual direction, spatial architecture, and interactive mastery of **[therishithakor.com](https://therishithakor.com/)**.
 
